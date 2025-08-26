@@ -11,12 +11,12 @@ $ docker compose down
 ```
 
 ##### Connection
-- go to grafana <ip>:3000
+- go to grafana < ip >:3000
 - connection -> Data Source
 - add new Data source -> prometheus
 - put your prometheus network on connection 
 ```
-    exp : http://192.168.29.122:9090
+    exp : http://< ip >:9090
 ```
 - click save & test
 
